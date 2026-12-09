@@ -1,5 +1,27 @@
 [
   {
+    "id": "2026-12-09-morning-auto",
+    "date": "2026-12-09",
+    "title": "Morning Brief: 1 AI Update — 2026-12-09",
+    "summary": "Automated scan found 1 relevant AI engineering update in the last 36 hours. Review the highlights and linked sources to stay current.",
+    "type": "morning-brief",
+    "affectedLessons": [
+      15,
+      16,
+      31
+    ],
+    "highlights": [
+      "[LangGraph] LangGraph: langgraph==1.3.0"
+    ],
+    "sources": [
+      {
+        "title": "LangGraph: LangGraph: langgraph==1.3.0",
+        "url": "https://github.com/langchain-ai/langgraph/releases/tag/1.3.0"
+      }
+    ],
+    "teacherNote": "Stay curious, stay current. Pick one item from today's brief and connect it to something you've already learned in the curriculum."
+  },
+  {
     "id": "2026-12-08-morning-auto",
     "date": "2026-12-08",
     "title": "Morning Brief: 1 AI Update — 2026-12-08",
@@ -905,50 +927,6 @@
       {
         "title": "LangGraph: LangGraph: langgraph-cli==0.4.34",
         "url": "https://github.com/langchain-ai/langgraph/releases/tag/cli%3D%3D0.4.34"
-      }
-    ],
-    "teacherNote": "Stay curious, stay current. Pick one item from today's brief and connect it to something you've already learned in the curriculum."
-  },
-  {
-    "id": "2026-10-13-morning-auto",
-    "date": "2026-10-13",
-    "title": "Morning Brief: 5 AI Updates — 2026-10-13",
-    "summary": "Automated scan found 5 relevant AI engineering updates in the last 36 hours. Review the highlights and linked sources to stay current.",
-    "type": "morning-brief",
-    "affectedLessons": [
-      15,
-      16,
-      31,
-      12,
-      26
-    ],
-    "highlights": [
-      "[LangGraph] LangGraph: langgraph-checkpoint-postgres==3.1.3",
-      "[LangGraph] LangGraph: langgraph-checkpoint-sqlite==3.1.2",
-      "[LangGraph] LangGraph: langgraph-sdk==0.4.7",
-      "[LangGraph] LangGraph: langgraph==1.2.15",
-      "[LangGraph] LangGraph: langgraph-checkpoint==4.3.0"
-    ],
-    "sources": [
-      {
-        "title": "LangGraph: LangGraph: langgraph-checkpoint-postgres==3.1.3",
-        "url": "https://github.com/langchain-ai/langgraph/releases/tag/checkpointpostgres%3D%3D3.1.3"
-      },
-      {
-        "title": "LangGraph: LangGraph: langgraph-checkpoint-sqlite==3.1.2",
-        "url": "https://github.com/langchain-ai/langgraph/releases/tag/checkpointsqlite%3D%3D3.1.2"
-      },
-      {
-        "title": "LangGraph: LangGraph: langgraph-sdk==0.4.7",
-        "url": "https://github.com/langchain-ai/langgraph/releases/tag/sdk%3D%3D0.4.7"
-      },
-      {
-        "title": "LangGraph: LangGraph: langgraph==1.2.15",
-        "url": "https://github.com/langchain-ai/langgraph/releases/tag/1.2.15"
-      },
-      {
-        "title": "LangGraph: LangGraph: langgraph-checkpoint==4.3.0",
-        "url": "https://github.com/langchain-ai/langgraph/releases/tag/checkpoint%3D%3D4.3.0"
       }
     ],
     "teacherNote": "Stay curious, stay current. Pick one item from today's brief and connect it to something you've already learned in the curriculum."
