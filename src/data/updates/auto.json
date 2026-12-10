@@ -1,5 +1,54 @@
 [
   {
+    "id": "2026-12-10-morning-auto",
+    "date": "2026-12-10",
+    "title": "Morning Brief: 6 AI Updates — 2026-12-10",
+    "summary": "Automated scan found 6 relevant AI engineering updates in the last 36 hours. Review the highlights and linked sources to stay current.",
+    "type": "morning-brief",
+    "affectedLessons": [
+      15,
+      16,
+      31,
+      12,
+      26
+    ],
+    "highlights": [
+      "[LangGraph] LangGraph: langgraph==1.3.2",
+      "[LangGraph] LangGraph: langgraph-checkpoint-sqlite==3.2.0",
+      "[LangGraph] LangGraph: langgraph-sdk==0.4.16",
+      "[OpenAI Blog] Additional privacy information for Australian users",
+      "[LangGraph] LangGraph: langgraph==1.3.1",
+      "[LangGraph] LangGraph: langgraph-sdk==0.4.15"
+    ],
+    "sources": [
+      {
+        "title": "LangGraph: LangGraph: langgraph==1.3.2",
+        "url": "https://github.com/langchain-ai/langgraph/releases/tag/1.3.2"
+      },
+      {
+        "title": "LangGraph: LangGraph: langgraph-checkpoint-sqlite==3.2.0",
+        "url": "https://github.com/langchain-ai/langgraph/releases/tag/checkpointsqlite%3D%3D3.2.0"
+      },
+      {
+        "title": "LangGraph: LangGraph: langgraph-sdk==0.4.16",
+        "url": "https://github.com/langchain-ai/langgraph/releases/tag/sdk%3D%3D0.4.16"
+      },
+      {
+        "title": "OpenAI Blog: Additional privacy information for Australian users",
+        "url": "https://openai.com/policies/au-privacy-information"
+      },
+      {
+        "title": "LangGraph: LangGraph: langgraph==1.3.1",
+        "url": "https://github.com/langchain-ai/langgraph/releases/tag/1.3.1"
+      },
+      {
+        "title": "LangGraph: LangGraph: langgraph-sdk==0.4.15",
+        "url": "https://github.com/langchain-ai/langgraph/releases/tag/sdk%3D%3D0.4.15"
+      }
+    ],
+    "teacherNote": "Stay curious, stay current. Pick one item from today's brief and connect it to something you've already learned in the curriculum."
+  },
+  {
     "id": "2026-12-09-morning-auto",
     "date": "2026-12-09",
     "title": "Morning Brief: 1 AI Update — 2026-12-09",
@@ -893,40 +942,6 @@
       {
         "title": "LangGraph: LangGraph: langgraph-cli==0.4.35",
         "url": "https://github.com/langchain-ai/langgraph/releases/tag/cli%3D%3D0.4.35"
-      }
-    ],
-    "teacherNote": "Stay curious, stay current. Pick one item from today's brief and connect it to something you've already learned in the curriculum."
-  },
-  {
-    "id": "2026-10-14-morning-auto",
-    "date": "2026-10-14",
-    "title": "Morning Brief: 3 AI Updates — 2026-10-14",
-    "summary": "Automated scan found 3 relevant AI engineering updates in the last 36 hours. Review the highlights and linked sources to stay current.",
-    "type": "morning-brief",
-    "affectedLessons": [
-      8,
-      9,
-      4,
-      15,
-      16
-    ],
-    "highlights": [
-      "[OpenAI Python SDK] OpenAI Python SDK: v3.31.0",
-      "[OpenAI Python SDK] OpenAI Python SDK: v3.30.0",
-      "[LangGraph] LangGraph: langgraph-cli==0.4.34"
-    ],
-    "sources": [
-      {
-        "title": "OpenAI Python SDK: OpenAI Python SDK: v3.31.0",
-        "url": "https://github.com/openai/openai-python/releases/tag/v3.31.0"
-      },
-      {
-        "title": "OpenAI Python SDK: OpenAI Python SDK: v3.30.0",
-        "url": "https://github.com/openai/openai-python/releases/tag/v3.30.0"
-      },
-      {
-        "title": "LangGraph: LangGraph: langgraph-cli==0.4.34",
-        "url": "https://github.com/langchain-ai/langgraph/releases/tag/cli%3D%3D0.4.34"
       }
     ],
     "teacherNote": "Stay curious, stay current. Pick one item from today's brief and connect it to something you've already learned in the curriculum."

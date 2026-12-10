@@ -139,8 +139,14 @@
     "gh:openai/openai-python:469970286",
     "gh:langchain-ai/langgraph:472456512",
     "gh:openai/openai-python:472826931",
-    "gh:langchain-ai/langgraph:474421138"
+    "gh:langchain-ai/langgraph:474421138",
+    "gh:langchain-ai/langgraph:477065904",
+    "gh:langchain-ai/langgraph:477043220",
+    "gh:langchain-ai/langgraph:477032602",
+    "rss:aHR0cHM6Ly9vcGVuYWkuY29tL3BvbGlj",
+    "gh:langchain-ai/langgraph:476046746",
+    "gh:langchain-ai/langgraph:476023396"
   ],
-  "lastRun": "2026-12-09T20:08:29.294Z",
-  "lastBriefDate": "2026-12-09"
+  "lastRun": "2026-12-10T22:05:55.570Z",
+  "lastBriefDate": "2026-12-10"
 }
