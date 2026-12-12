@@ -1,5 +1,39 @@
 [
   {
+    "id": "2026-12-12-morning-auto",
+    "date": "2026-12-12",
+    "title": "Morning Brief: 3 AI Updates — 2026-12-12",
+    "summary": "Automated scan found 3 relevant AI engineering updates in the last 36 hours. Review the highlights and linked sources to stay current.",
+    "type": "morning-brief",
+    "affectedLessons": [
+      15,
+      16,
+      31,
+      12,
+      26
+    ],
+    "highlights": [
+      "[OpenAI Python SDK] OpenAI Python SDK: v3.68.0",
+      "[LangGraph] LangGraph: langgraph==1.3.3",
+      "[LangGraph] LangGraph: langgraph-sdk==0.4.17"
+    ],
+    "sources": [
+      {
+        "title": "OpenAI Python SDK: OpenAI Python SDK: v3.68.0",
+        "url": "https://github.com/openai/openai-python/releases/tag/v3.68.0"
+      },
+      {
+        "title": "LangGraph: LangGraph: langgraph==1.3.3",
+        "url": "https://github.com/langchain-ai/langgraph/releases/tag/1.3.3"
+      },
+      {
+        "title": "LangGraph: LangGraph: langgraph-sdk==0.4.17",
+        "url": "https://github.com/langchain-ai/langgraph/releases/tag/sdk%3D%3D0.4.17"
+      }
+    ],
+    "teacherNote": "Stay curious, stay current. Pick one item from today's brief and connect it to something you've already learned in the curriculum."
+  },
+  {
     "id": "2026-12-11-morning-auto",
     "date": "2026-12-11",
     "title": "Morning Brief: 2 AI Updates — 2026-12-11",
@@ -891,50 +925,6 @@
       {
         "title": "OpenAI Python SDK: OpenAI Python SDK: v3.34.0",
         "url": "https://github.com/openai/openai-python/releases/tag/v3.34.0"
-      }
-    ],
-    "teacherNote": "Stay curious, stay current. Pick one item from today's brief and connect it to something you've already learned in the curriculum."
-  },
-  {
-    "id": "2026-10-17-morning-auto",
-    "date": "2026-10-17",
-    "title": "Morning Brief: 5 AI Updates — 2026-10-17",
-    "summary": "Automated scan found 5 relevant AI engineering updates in the last 36 hours. Review the highlights and linked sources to stay current.",
-    "type": "morning-brief",
-    "affectedLessons": [
-      15,
-      16,
-      31,
-      5,
-      19
-    ],
-    "highlights": [
-      "[OpenAI Python SDK] OpenAI Python SDK: v3.33.0",
-      "[LangGraph] LangGraph: langgraph==1.2.16",
-      "[LangGraph] LangGraph: langgraph-sdk==0.4.8",
-      "[OpenAI Python SDK] OpenAI Python SDK: v3.32.0",
-      "[LangGraph] LangGraph: langgraph-cli==0.4.36"
-    ],
-    "sources": [
-      {
-        "title": "OpenAI Python SDK: OpenAI Python SDK: v3.33.0",
-        "url": "https://github.com/openai/openai-python/releases/tag/v3.33.0"
-      },
-      {
-        "title": "LangGraph: LangGraph: langgraph==1.2.16",
-        "url": "https://github.com/langchain-ai/langgraph/releases/tag/1.2.16"
-      },
-      {
-        "title": "LangGraph: LangGraph: langgraph-sdk==0.4.8",
-        "url": "https://github.com/langchain-ai/langgraph/releases/tag/sdk%3D%3D0.4.8"
-      },
-      {
-        "title": "OpenAI Python SDK: OpenAI Python SDK: v3.32.0",
-        "url": "https://github.com/openai/openai-python/releases/tag/v3.32.0"
-      },
-      {
-        "title": "LangGraph: LangGraph: langgraph-cli==0.4.36",
-        "url": "https://github.com/langchain-ai/langgraph/releases/tag/cli%3D%3D0.4.36"
       }
     ],
     "teacherNote": "Stay curious, stay current. Pick one item from today's brief and connect it to something you've already learned in the curriculum."
