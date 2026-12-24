@@ -165,8 +165,9 @@
     "gh:openai/openai-python:488514638",
     "gh:openai/openai-python:488219573",
     "gh:langchain-ai/langgraph:488150605",
-    "gh:langchain-ai/langgraph:488144049"
+    "gh:langchain-ai/langgraph:488144049",
+    "gh:openai/openai-python:493946500"
   ],
-  "lastRun": "2026-12-23T13:16:00.598Z",
-  "lastBriefDate": "2026-12-19"
+  "lastRun": "2026-12-24T13:25:31.202Z",
+  "lastBriefDate": "2026-12-24"
 }
